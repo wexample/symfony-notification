@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-notification",
   "description": "Notifications addressed to people: a catalogue of types, an inbox, each person's choice of channel, and once per window for reminders — sent by mail, chat or webhook",
-  "version": "2.2.7",
+  "version": "2.2.8",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -32,7 +32,7 @@
     "symfony/security-core": "^7.4 || ^8.0",
     "symfony/uid": "^7.4 || ^8.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=30.0.0",
+    "wexample/symfony-loader": ">=31.0.0",
     "wexample/symfony-mail": ">=5.0.0",
     "wexample/symfony-translations": ">=23.0.0"
   },
