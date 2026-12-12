@@ -11,57 +11,57 @@ fr:
 zh:
   subject: 通知
   open: 打开
-  unsubscribe: 通过邮件停止接收这些通知
+  unsubscribe: 不再通过邮件接收这些通知
 
 ar:
   subject: إشعار
-  open: فتح
-  unsubscribe: 'أوقف استلام هذه الإشعارات عبر البريد'
+  open: افتح
+  unsubscribe: 'لا أريد تلقي هذه الإشعارات عبر البريد الإلكتروني'
 
 hi:
   subject: 'एक सूचना'
   open: खोलें
-  unsubscribe: 'इन सूचनाओं को मेल द्वारा प्राप्त करना बंद करें'
+  unsubscribe: 'इन सूचनाओं के लिए ईमेल प्राप्त करना बंद करें'
 
 he:
-  subject: התראה
+  subject: הודעה
   open: פתח
-  unsubscribe: 'הפסק לקבל התראות אלו במייל'
+  unsubscribe: 'להפסיק לקבל התראות אלו במייל'
 
 fa:
   subject: 'یک اعلان'
   open: 'باز کردن'
-  unsubscribe: 'دریافت این اعلان‌ها از طریق ایمیل را متوقف کنید'
+  unsubscribe: 'دیگر این اعلان‌ها را به ایمیل دریافت نکنید'
 
 ur:
-  subject: 'ایک اطلاع'
+  subject: 'ایک نوٹیفیکیشن'
   open: کھولیں
-  unsubscribe: 'ان اطلاعات کو ای میل کے ذریعے وصول کرنا بند کریں'
+  unsubscribe: 'یہ نوٹیفیکیشنز ای میل کے ذریعے مزید نہ حاصل کریں'
 
 ja:
   subject: 通知
   open: 開く
-  unsubscribe: これらの通知をメールで受け取るのをやめる
+  unsubscribe: これ以上のメール通知を受け取らない
 
 ko:
   subject: 알림
   open: 열기
-  unsubscribe: '이 알림을 더 이상 이메일로 받지 않으려면 구독 해지'
+  unsubscribe: '이 알림을 더 이상 이메일로 받지 않기'
 
 bn:
-  subject: 'একটি বিজ্ঞপ্তি'
-  open: খোলুন
-  unsubscribe: 'মেইলে এই বিজ্ঞপ্তিগুলি পানো বন্ধ করুন'
+  subject: 'একটি নোটিফিকেশন'
+  open: খুলুন
+  unsubscribe: 'এই নোটিফিকেশনগুলো ইমেইলে আর পাবেন না'
 
 th:
   subject: การแจ้งเตือน
   open: เปิด
-  unsubscribe: หยุดรับการแจ้งเตือนเหล่านี้ทางอีเมล
+  unsubscribe: ยกเลิกการรับการแจ้งเตือนทางอีเมลนี้
 
 de:
   subject: 'Eine Benachrichtigung'
   open: Öffnen
-  unsubscribe: 'Hören Sie auf, diese Benachrichtigungen per E-Mail zu erhalten'
+  unsubscribe: 'Diese Benachrichtigungen per E-Mail abbestellen'
 
 fi:
   subject: Ilmoitus
@@ -71,12 +71,12 @@ fi:
 ru:
   subject: Уведомление
   open: Открыть
-  unsubscribe: 'Отменить получение этих уведомлений по почте'
+  unsubscribe: 'Больше не получать эти уведомления по электронной почте'
 
 pl:
   subject: Powiadomienie
   open: Otwórz
-  unsubscribe: 'Zrezygnuj z otrzymywania tych powiadomień pocztą'
+  unsubscribe: 'Nie odbieraj tych powiadomień e-mailem'
 
 es:
   subject: 'Una notificación'
@@ -86,17 +86,17 @@ es:
 it:
   subject: 'Una notifica'
   open: Apri
-  unsubscribe: 'Interrompi la ricezione di queste notifiche via email'
+  unsubscribe: "Annulla l'iscrizione a queste notifiche via email"
 
 pt_BR:
   subject: 'Uma notificação'
   open: Abrir
-  unsubscribe: 'Pare de receber essas notificações por e-mail'
+  unsubscribe: 'Parar de receber essas notificações por email'
 
 tr:
-  subject: 'Bir bildirim'
+  subject: Bildirim
   open: Aç
-  unsubscribe: 'Bu bildirimleri e-posta ile almaktan vazgeç'
+  unsubscribe: 'Bu bildirimleri mail ile almak istemiyorum'
 
 vi:
   subject: 'Thông báo'
@@ -111,4 +111,4 @@ id:
 nl:
   subject: 'Een melding'
   open: Openen
-  unsubscribe: 'Stop met het ontvangen van deze meldingen per e-mail'
+  unsubscribe: 'Deze meldingen niet meer per e-mail ontvangen'
