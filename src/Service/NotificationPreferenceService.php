@@ -5,6 +5,7 @@ namespace Wexample\SymfonyNotification\Service;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\UriSigner;
+use Symfony\Component\Routing\Exception\RouteNotFoundException;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Wexample\SymfonyNotification\Class\NotificationCategory;
 use Wexample\SymfonyNotification\Entity\Notification;
@@ -124,14 +125,18 @@ class NotificationPreferenceService
      */
     public function getUnsubscribeUrl(Notification $notification, string $channel): ?string
     {
-        if (! $this->urlGenerator->getRouteCollection()->get(NotificationRoute::UNSUBSCRIBE)) {
+        try {
+            $url = $this->urlGenerator->generate(NotificationRoute::UNSUBSCRIBE, [
+                self::PARAMETER_NOTIFICATION => (string) $notification->getId(),
+                self::PARAMETER_CHANNEL => $channel,
+            ], UrlGeneratorInterface::ABSOLUTE_URL);
+        } catch (RouteNotFoundException) {
+            // Learnt from the generator, which knows its routes as compiled:
+            // asking the collection would build every route again, for each mail.
             return null;
         }
 
-        return $this->uriSigner->sign($this->urlGenerator->generate(NotificationRoute::UNSUBSCRIBE, [
-            self::PARAMETER_NOTIFICATION => (string) $notification->getId(),
-            self::PARAMETER_CHANNEL => $channel,
-        ], UrlGeneratorInterface::ABSOLUTE_URL));
+        return $this->uriSigner->sign($url);
     }
 
     /**
