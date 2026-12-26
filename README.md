@@ -1,6 +1,6 @@
 # symfony-notification
 
-Version: 3.0.0
+Version: 3.0.1
 
 Notifications addressed to people: a catalogue of types, an inbox, each person's choice of channel, and once per window for reminders — sent by mail, chat or webhook
 
